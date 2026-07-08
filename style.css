@@ -94,6 +94,10 @@ footer > div { width: min(1120px, calc(100% - 40px)); min-height: 70px; margin: 
 .archive-shell li { margin: 8px 0; }
 .student-section + .student-section { margin-top: 38px; }
 .student-section h2 { margin: 0 0 16px; padding-bottom: 8px; border-bottom: 1px solid var(--line); font-size: 24px; }
+.student-subsection { margin-top: 18px; }
+.student-subsection h3 { margin: 0 0 12px; color: var(--navy); font-size: 19px; }
+.student-list { margin: 0; padding: 0; list-style: none; }
+.student-list li { margin: 0 0 8px; padding: 0; color: var(--ink); font-weight: 600; }
 .empty-state { padding: 22px 24px; color: var(--muted); background: #f7f7f5; border: 1px dashed #cbc8c1; border-radius: 7px; }
 .empty-state p { margin: 0; }
 
