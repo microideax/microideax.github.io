@@ -7,6 +7,7 @@
     ['teaching.html', 'Teaching', '教学'],
     ['services.html', 'Services', '学术服务'],
     ['publicity.html', 'Publicity', '学术报告'],
+    ['positions.html', 'Join Us', '招生'],
     ['misc.html', 'Misc', '其他']
   ];
 
