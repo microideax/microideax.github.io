@@ -164,6 +164,7 @@ footer > div { width: min(1120px, calc(100% - 40px)); min-height: 70px; margin: 
 .student-subsection h3 { margin: 0 0 12px; color: var(--navy); font-size: 19px; }
 .student-list { margin: 0; padding: 0 0 0 20px; list-style: none; }
 .student-list li { margin: 0 0 8px; padding: 0; color: var(--ink); font-weight: 600; }
+.student-note { color: var(--muted); font-size: 12px; font-weight: 400; }
 .empty-state { padding: 22px 24px; color: var(--muted); background: #f7f7f5; border: 1px dashed #cbc8c1; border-radius: 7px; }
 .empty-state p { margin: 0; }
 
