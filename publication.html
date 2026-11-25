@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <link rel="stylesheet" href="style.css">
   <script src="site.js" defer></script>
+  <script src="bibtex.js" defer></script>
   <style>
     body {
       background-color: white;
@@ -53,56 +54,544 @@
     </font>
   </h2>
   <ol>
-    <li><span class="tag accepted">Accepted</span><b>[MICRO'26]</b> <u><b>Yao Chen</b></u>, Feng Yu, Hongshi Tan, Xuanhua Shi, Weng-Fai Wong, Bingsheng He, Hai Jin. HiCAM: Accelerating Parallel Triangle Counting via Bit-Efficient Content-Addressable Memory on FPGA.</li>
-    <li><span class="tag accepted">Accepted</span><b>[MICRO'26]</b> Hongshi Tan, <u><b>Yao Chen</b></u>, Xinyu Chen, Qizhen Zhang, Weng-Fai Wong, Bingsheng He. RidgeBridge: Random Access Optimized Interconnect Architecture for Scalable Graph Random Walks.</li>
-    <li><span class="tag accepted">Accepted</span><b>[SC'26]</b> Sitian Chen, Amelie Chi Zhou, Yusen Li, <u><b>Yao Chen</b></u>, Minwen Deng, Jintao Meng. PIMCQG: Co-Designing Billion-Scale Graph-Based Approximate Nearest Neighbor Search for Processing-in-Memory.</li>
-    <li><span class="tag accepted">Accepted</span><b>[ICCAD'26]</b> Qingyu Zou, Feng Yu, Hongshi Tan, <u><b>Yao Chen</b></u>, Weng-Fai Wong, Bingsheng He. HLS-Seek: QoR-Aware Code Generation for High-Level Synthesis via Proxy Comparative Reward Reinforcement Learning.</li>
-    <li><b>[APPT'26]</b> Qian Xiong, Weiliang Ma, Ligang He, Yufan Bai, <u><b>Yao Chen</b></u>, Hai Jin, Xuanhua Shi<sup>#</sup>. HieraNTT: A Memory Hierarchy-Aware Data Access Architecture for Efficient Number Theoretic Transform on GPU.</li>
-    <li><b>[ICML'26]</b> Yingze Li, Dong Wang, Yiming Guo, <u><b>Yao Chen<sup>#</sup></b></u>, Hongzhi Wang<sup>#</sup>, Bingsheng He. Prefix cache aware data reordering for LLM augmented database analytics.</li>
-    <li><b>[ISCA'26]</b> Hongshi Tan, <u><b>Yao Chen</b></u>, Gustavo Alonso, Weng-Fai Wong, Bingsheng He. Approaching Shannon Bound with Lossless LLM Weight Compression.</li>
-    <li><b>[ISCA'26]</b> Feng Yu, Hongshi Tan, <u><b>Yao Chen<sup>#</sup></b></u>, Weng-Fai Wong, Bingsheng He<sup>#</sup>. XtraMAC: An Efficient MAC Architecture for Mixed-Precision LLM Inference on FPGA.</li>
-    <li><b>[HPCA'26]</b> Hongshi Tan, <u><b>Yao Chen<sup>#</sup></b></u>, Xinyu Chen, Qizhen Zhang, Cheng Chen, Weng-Fai Wong, Bingsheng He. RidgeWalker: Perfectly Pipelined Graph Random Walks on FPGAs.</li>
-    <li><b>[MICRO'25]</b> <u><b>Yao Chen</b></u>, Cheng Gong, Bingsheng He. HiPACK: Efficient Sub-8-Bit Direct Convolution with SIMD and Bitwise Management.</li>
-    <li><b>[KDD'25]</b> Silin Zhou, <u><b>Yao Chen<sup>#</sup></b></u>, Shuo Shang<sup>#</sup>, Lisi Chen, Bingsheng He, and Ryosuke Shibasaki. Blurred Encoding for Trajectory Representation Learning.</li>
-    <li><b>[DAC'25]</b> <u><b>Yao Chen</b></u>, Feng Yu, Di Wu, Weng-Fai Wong, and Bingsheng He. Configurable DSP-Based CAM Architecture for Data-Intensive Applications on FPGAs.</li>
-    <li><b>[SIGMOD'25]</b> Feng Yu, Hongshi Tan, Xinyu Chen, <u><b>Yao Chen<sup>#</sup></b></u>, Weng-Fai Wong, and Bingsheng He. Clementi: Efficient Load Balancing and Communication Overlap for Multi-FPGA Graph Processing.</li>
-    <li><b>[NAACL'25]</b> Borui Xu, Zeyi Wen, <u><b>Yao Chen<sup>#</sup></b></u>, Weiguo Liu<sup>#</sup>, and Bingsheng He. Evaluating Small Language Models for News Summarization: Implications and Factors Influencing Performance.</li>
-    <li><b>[SIGMOD'25]</b> Jixian Su, Chiyu Hao, Shixuan Sun, Hao Zhang, Sen Gao, Jiaxin Jiang, <u><b>Yao Chen</b></u>, Chenyi Zhang, Bingsheng He, and Minyi Guo. Revisiting the Design of In-Memory Dynamic Graph Storage.</li>
-    <li><b>[ICDE'25]</b> Yujian Fu, Cheng Chen, <u><b>Yao Chen</b></u>, Weng-Fai Wong, Bingsheng He. Vista: Vector Indexing and Search for Large-scale Imbalanced Datasets.</li>
-    <li><b>[KDD'25]</b> Borui Xu, Zeyi Wen, <u><b>Yao Chen<sup>#</sup></b></u>, Weiguo Liu<sup>#</sup>, and Bingsheng He. ScalaGBM: Memory Efficient GBDT training for high-dimensional data on GPU.</li>
-    <li><b>[ECCV'24]</b> Cheng Gong, <u><b>Yao Chen<sup>#</sup></b></u>, Qiuyang Luo, Ye Lu, Tao Li, Yuzhi Zhang, Yufei Sun<sup>#</sup>, Le Zhang. Deep Feature Surgery: Towards Accurate and Efficient Multi-Exit Networks.</li>
-    <li><b>[SIGMOD'24]</b> Qiange Wang, <u><b>Yao Chen</b></u>, Weng-Fai Wong, Bingsheng He. HongTu: Scalable Full-Graph GNN Training on Multiple GPUs.</li>
-    <li><b>[SIGMOD'23]</b> Hongshi Tan, Xinyu Chen, <u><b>Yao Chen<sup>#</sup></b></u>, Bingsheng He<sup>#</sup>, Weng-Fai Wong. LightRW: FPGA Accelerated Graph Dynamic Random Walks. (Passed Artifact Evaluation)</li>
-    <li><b>[MICRO'22]</b> Xinyu Chen, <u><b>Yao Chen</b></u>, Feng Cheng, Hongshi Tan, Weng-Fai Wong, Bingsheng He. ReGraph: Scaling Graph Processing on HBM-enabled FPGAs with Heterogeneous Pipelines.</li>
-    <li><b>[ASP-DAC'22]</b> Xinheng Liu*, <u><b>Yao Chen</b></u>*, Junhao Pan, Jinjun Xiong, Deming Chen. HiKonv: High throughput quantized convolution with novel bit-wise management and computation.</li>
-    <li><b>[WACV'22]</b> Prakhar Ganesh*, <u><b>Yao Chen</b></u>*, David Yin Yang, Marianne Winslett, Deming Chen. YOLO-ReT: Towards high accuracy real-time object detection on edge GPUs. [<a href="https://www.computer.org/csdl/proceedings-article/wacv/2022/091500b311/1B13M74lSow" target="_blank">Link</a>]</li>
-    <li><b>[ASAP'22]</b> Xinheng Liu, <u><b>Yao Chen</b></u>, Cong Hao, Ashutosh Dhar, Deming Chen. WinoCNN: Kernel sharing winograd systolic array for efficient convolutional neural network acceleration on FPGAs.</li>
-    <li><b>[ICS'21]</b> Hongshi Tan, Xinyu Chen, <u><b>Yao Chen</b></u>, Wengfai Wong, Bingsheng He. ThundeRiNG: Generating multiple independent random number sequences on FPGAs.</li>
-    <li><b>[GLSVLSI'21]</b> <u><b>Yao Chen</b></u>, Cole Hawkins, Kaiqi Zhang, Zheng Zhang, Cong Hao. 3U-EdgeAI: Ultra-low memory training, ultra-low bitwidth quantization, and ultra-low latency acceleration. [<a href="https://dl.acm.org/doi/abs/10.1145/3453688.3461738" target="_blank">Link</a>]</li>
-    <li><b>[DAC'21]</b> Lixiang Li, <u><b>Yao Chen</b></u>, Zacharie Zirnheld, Pan Li, Cong Hao. MELOPPR: Software/hardware co-design for memory-efficient low-latency personalized pagerank.</li>
-    <li><b>[DAC'21]</b> Xinyu Chen, Hongshi Tan, <u><b>Yao Chen</b></u>, Wengfai Wong, Bingsheng He, Deming Chen. Skew-oblivious data routing for data intensive applications on FPGAs with HLS.</li>
-    <li><b>[FPGA'21]</b> Xinyu Chen, Hongshi Tan, <u><b>Yao Chen</b></u>, Wengfai Wong, Bingsheng He, Deming Chen. ThunderGP: HLS-based graph processing framework on FPGAs. (Passed Artifact Evaluation)</li>
-    <li><b>[GLSVLSI'20]</b> Cong Hao, <u><b>Yao Chen</b></u>, Xiaofan Zhang, Yuhong Li, Jinjun Xiong, Wen-mei Hwu, Deming Chen. Effective algorithm-accelerator co-design for AI solutions on edge devices.</li>
-    <li><b>[ACL'20]</b> Ruichu Cai, Zhihao Liang, Boyan Xu, Zijian Li, Yuexing Hao, <u><b>Yao Chen</b></u>. TAG: Type-auxiliary guiding for code comment generation.</li>
-    <li><b>[ICDCS'20]</b> <u><b>Yao Chen</b></u>, Xin Long, Jiong He, Yuhang Chen, Hongshi Tan, Zhenxiang Zhang, Marianne Winslett, Deming Chen. HaoCL: Harnessing large-scale heterogeneous processors made easy.</li>
-    <li><b>[DAC'20]</b> Yuhong Li, Cong Hao, Xiaofan Zhang, Xinheng Liu, <u><b>Yao Chen</b></u>, Jinjun Xiong, Wen mei Hwu, Deming Chen. EDD: Efficient differentiable DNN architecture and implementation co-search for embedded AI solutions.</li>
-    <li><b>[CIDR'19]</b> Xinyu Chen, <u><b>Yao Chen</b></u>, Ronak Bajaj, Jiong He, Bingsheng He, Weng-Fai Wong, Deming Chen. Is FPGA useful for hash joins? Exploring hash joins on coupled CPU-FPGA architecture.</li>
-    <li><b>[ICCAD'19]</b> Cong Hao, <u><b>Yao Chen</b></u>, Xinheng Liu, Atif Sarwari, Daryl Sew, Ashutosh Dhar, Bryan Wu, Dongdong Fu, Jinjun Xiong, Wen-mei Hwu, Junli Gu, Deming Chen. NAIS: Neural architecture and implementation search and its applications in autonomous driving. (Invited)</li>
-    <li><b>[FPL'19]</b> Xinyu Chen, Ronak Bajaj, <u><b>Yao Chen</b></u>, Jiong He, Weng-Fai Wong, Bingsheng He, Deming Chen. On-the-fly parallel data shuffling for graph processing on OpenCL-based FPGAs.</li>
-    <li><b>[ODML-CDNNR'19]</b> Xiaofan Zhang, Cong Hao, Yuhong Li, <u><b>Yao Chen</b></u>, Jinjun Xiong, Wen-mei Hwu, Deming Chen. A bi-directional co-design approach to enable deep learning on IoT devices. In Proceedings of the ICML 2019 Workshop, Joint Workshop on On-Device Machine Learning & Compact Deep Neural Network Representations.</li>
-    <li><b>[ISVLSI'19]</b> <u><b>Yao Chen</b></u>, Kai Zhang, Cheng Gong, Cong Hao, Xiaofan Zhang, Tao Li, Deming Chen. T-DLA: An open-source deep learning accelerator for ternarized DNN models on embedded FPGA. [<a href="https://ieeexplore.ieee.org/document/8839554" target="_blank">Link</a>]</li>
-    <li><b>[IJCNN'19]</b> Cheng Gong, Tao Li, Ye Lu, Cong Hao, Xiaofan Zhang, Deming Chen, <u><b>Yao Chen</b></u>. μL2Q: An ultra-low loss quantization method for DNN compression.</li>
-    <li><b>[FPGA'19]</b> <u><b>Yao Chen</b></u>, Jiong He, Xiaofan Zhang, Cong Hao, Deming Chen. Cloud-DNN: An open framework for mapping DNN models to cloud FPGAs. [<a href="https://dl.acm.org/doi/10.1145/3289602.3293915" target="_blank">Link</a>]</li>
-    <li><b>[ISCAS'19]</b> Huachao Xu, Jinlong Hu, <u><b>Yao Chen</b></u>, Guofeng Li, Chao Lu. Pico-ampere voltage references for iot systems.</li>
-    <li><b>[BIBM'18]</b> <u><b>Yao Chen</b></u>, Libo Huang, Jiong He, Kunyao Zhao, Ruichu Cai, Zhifeng Hao. HASS: High accuracy spike sorting with wavelet package decomposition and mutual information.</li>
-    <li><b>[ICDCS'18]</b> Jiong He, <u><b>Yao Chen</b></u>, Tom Zhengjia Fu, Xin Long, Marianne Winslett, Liang You, Zhenjie Zhang. HaaS: Cloud-based real-time data analytics with heterogeneity-aware scheduling.</li>
-    <li><b>[ICSICT'18]</b> Huachao Xu, <u><b>Yao Chen</b></u>, Jinlong Hu, Hongkun Cai, Tao Du, Ke Liang, Guofeng Li. 110pA, 170ppm/V, -77dB@100hz voltage reference for IoT systems.</li>
-    <li><b>[ICSICT'18]</b> Huachao Xu, <u><b>Yao Chen</b></u>, Jinlong Hu, Tao Du, Hongkun Cai, Ke Liang, Guofeng Li. 73 pA, 250 ppm/v, -74db@100hz voltage reference using one type of MOSFETs.</li>
-    <li><b>[ICCSS'18]</b> Jinlong Hu, Huachao Xu, Tao Du, Guofeng Li, <u><b>Yao Chen</b></u>. Anovel1.03ppm/°C wide temperature range curvature compensated bandgap voltage reference.</li>
-    <li><b>[ISVLSI'16]</b> Tan Nguyen, <u><b>Yao Chen</b></u>, Kyle Rupnow, Swathi T. Gurumani, Deming Chen. SoC, NoC and hierarchical bus implementations of applications on FPGAs using the FCUDA flow.</li>
-    <li><b>[FPGA'16]</b> Xinheng Liu, <u><b>Yao Chen</b></u>, Tan Nguyen, Swathi Gurumani, Kyle Rupnow, Deming Chen. High level synthesis of complex applications: An h.264 video decoder.</li>
-    <li><b>[ASICON'15]</b> Liwei Yang, <u><b>Yao Chen</b></u>, Wei Zuo, Tan Nguyen, Swathi T. Gurumani, Kyle Rupnow, Deming Chen. System-level design solutions: Enabling the IoT explosion.</li>
-    <li><b>[FCCM'14]</b> Swathi T. Gurumani, Jacob Tolar, <u><b>Yao Chen</b></u>, Yun Liang, Kyle Rupnow, Deming Chen. Integrated CUDA-to-FPGA synthesis with Network-on-Chip.</li>
+    <li><span class="tag accepted">Accepted</span><b>[MICRO'26]</b> <u><b>Yao Chen</b></u>, Feng Yu, Hongshi Tan, Xuanhua Shi, Weng-Fai Wong, Bingsheng He, Hai Jin. HiCAM: Accelerating Parallel Triangle Counting via Bit-Efficient Content-Addressable Memory on FPGA. <span class="pub-links"><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-chen2026hicam">BibTeX</button></span><div class="bib-panel" id="bib-chen2026hicam" hidden><pre>@inproceedings{chen2026hicam,
+  author    = {Chen, Yao and Yu, Feng and Tan, Hongshi and Shi, Xuanhua and Wong,
+               Weng-Fai and He, Bingsheng and Jin, Hai},
+  title     = {{HiCAM}: Accelerating Parallel Triangle Counting via Bit-Efficient
+               Content-Addressable Memory on {FPGA}},
+  booktitle = {IEEE/ACM International Symposium on Microarchitecture (MICRO)},
+  year      = {2026},
+  note      = {To appear}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><span class="tag accepted">Accepted</span><b>[MICRO'26]</b> Hongshi Tan, <u><b>Yao Chen</b></u>, Xinyu Chen, Qizhen Zhang, Weng-Fai Wong, Bingsheng He. RidgeBridge: Random Access Optimized Interconnect Architecture for Scalable Graph Random Walks. <span class="pub-links"><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-tan2026ridgebridge">BibTeX</button></span><div class="bib-panel" id="bib-tan2026ridgebridge" hidden><pre>@inproceedings{tan2026ridgebridge,
+  author    = {Tan, Hongshi and Chen, Yao and Chen, Xinyu and Zhang, Qizhen and
+               Wong, Weng-Fai and He, Bingsheng},
+  title     = {{RidgeBridge}: Random Access Optimized Interconnect Architecture for
+               Scalable Graph Random Walks},
+  booktitle = {IEEE/ACM International Symposium on Microarchitecture (MICRO)},
+  year      = {2026},
+  note      = {To appear}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[SC'26]</b> Sitian Chen, Amelie Chi Zhou, Yusen Li, <u><b>Yao Chen</b></u>, Minwen Deng, Jintao Meng. PIMCQG: Co-Designing Billion-Scale Graph-Based Approximate Nearest Neighbor Search for Processing-in-Memory. <span class="pub-links"><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-chen2026pimcqg">BibTeX</button></span><div class="bib-panel" id="bib-chen2026pimcqg" hidden><pre>@inproceedings{chen2026pimcqg,
+  author    = {Chen, Sitian and Zhou, Amelie Chi and Li, Yusen and Chen, Yao and
+               Deng, Minwen and Meng, Jintao},
+  title     = {{PIMCQG}: Co-Designing Billion-Scale Graph-Based Approximate Nearest
+               Neighbor Search for Processing-in-Memory},
+  booktitle = {International Conference for High Performance Computing, Networking,
+               Storage and Analysis (SC)},
+  year      = {2026},
+  note      = {To appear}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[ICCAD'26]</b> Qingyu Zou, Feng Yu, Hongshi Tan, <u><b>Yao Chen</b></u>, Weng-Fai Wong, Bingsheng He. HLS-Seek: QoR-Aware Code Generation for High-Level Synthesis via Proxy Comparative Reward Reinforcement Learning. <span class="pub-links"><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-zou2026hls">BibTeX</button></span><div class="bib-panel" id="bib-zou2026hls" hidden><pre>@inproceedings{zou2026hls,
+  author    = {Zou, Qingyu and Yu, Feng and Tan, Hongshi and Chen, Yao and Wong,
+               Weng-Fai and He, Bingsheng},
+  title     = {{HLS}-Seek: {QoR}-Aware Code Generation for High-Level Synthesis via
+               Proxy Comparative Reward Reinforcement Learning},
+  booktitle = {IEEE/ACM International Conference on Computer-Aided Design (ICCAD)},
+  year      = {2026},
+  note      = {To appear}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[APPT'26]</b> Qian Xiong, Weiliang Ma, Ligang He, Yufan Bai, <u><b>Yao Chen</b></u>, Hai Jin, Xuanhua Shi<sup>#</sup>. HieraNTT: A Memory Hierarchy-Aware Data Access Architecture for Efficient Number Theoretic Transform on GPU. <span class="pub-links"><a href="https://link.springer.com/chapter/10.1007/978-981-92-4805-6_27" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-xiong2026hierantt">BibTeX</button></span><div class="bib-panel" id="bib-xiong2026hierantt" hidden><pre>@inproceedings{xiong2026hierantt,
+  author    = {Xiong, Qian and Ma, Weiliang and He, Ligang and Bai, Yufan and Chen,
+               Yao and Jin, Hai and Shi, Xuanhua},
+  title     = {{HieraNTT}: A Memory Hierarchy-Aware Data Access Architecture for
+               Efficient Number Theoretic Transform on {GPU}},
+  booktitle = {International Conference on Advanced Parallel Processing
+               Technologies (APPT)},
+  year      = {2026},
+  pages     = {404--419},
+  publisher = {Springer},
+  doi       = {10.1007/978-981-92-4805-6_27}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[ICML'26]</b> Yingze Li, Dong Wang, Yiming Guo, <u><b>Yao Chen<sup>#</sup></b></u>, Hongzhi Wang<sup>#</sup>, Bingsheng He. Prefix cache aware data reordering for LLM augmented database analytics. <span class="pub-links"><a href="https://icml.cc/virtual/2026/poster/63613" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-li2026prefix">BibTeX</button></span><div class="bib-panel" id="bib-li2026prefix" hidden><pre>@inproceedings{li2026prefix,
+  author    = {Li, Yingze and Wang, Dong and Guo, Yiming and Chen, Yao and Wang,
+               Hongzhi and He, Bingsheng},
+  title     = {Prefix cache aware data reordering for {LLM} augmented database
+               analytics},
+  booktitle = {International Conference on Machine Learning (ICML)},
+  year      = {2026},
+  url       = {https://icml.cc/virtual/2026/poster/63613}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[ISCA'26]</b> Hongshi Tan, <u><b>Yao Chen</b></u>, Gustavo Alonso, Weng-Fai Wong, Bingsheng He. Approaching Shannon Bound with Lossless LLM Weight Compression. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/11617475/" target="_blank" rel="noopener">Paper</a><a class="pdf-link" href="papers/shannonBound.pdf" target="_blank" rel="noopener">PDF</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-tan2026approaching">BibTeX</button></span><div class="bib-panel" id="bib-tan2026approaching" hidden><pre>@inproceedings{tan2026approaching,
+  author    = {Tan, Hongshi and Chen, Yao and Alonso, Gustavo and Wong, Weng-Fai
+               and He, Bingsheng},
+  title     = {Approaching Shannon Bound with Lossless {LLM} Weight Compression},
+  booktitle = {ACM/IEEE International Symposium on Computer Architecture (ISCA)},
+  year      = {2026},
+  pages     = {116--130},
+  publisher = {IEEE},
+  doi       = {10.1109/ISCA66397.2026.00024}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[ISCA'26]</b> Feng Yu, Hongshi Tan, <u><b>Yao Chen<sup>#</sup></b></u>, Weng-Fai Wong, Bingsheng He<sup>#</sup>. XtraMAC: An Efficient MAC Architecture for Mixed-Precision LLM Inference on FPGA. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/11617493/" target="_blank" rel="noopener">Paper</a><a class="pdf-link" href="papers/XtraMac.pdf" target="_blank" rel="noopener">PDF</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-yu2026xtramac">BibTeX</button></span><div class="bib-panel" id="bib-yu2026xtramac" hidden><pre>@inproceedings{yu2026xtramac,
+  author    = {Yu, Feng and Tan, Hongshi and Chen, Yao and Wong, Weng-Fai and He,
+               Bingsheng},
+  title     = {{XtraMAC}: An Efficient {MAC} Architecture for Mixed-Precision {LLM}
+               Inference on {FPGA}},
+  booktitle = {ACM/IEEE International Symposium on Computer Architecture (ISCA)},
+  year      = {2026},
+  pages     = {2536--2549},
+  publisher = {IEEE},
+  doi       = {10.1109/ISCA66397.2026.00177}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[HPCA'26]</b> Hongshi Tan, <u><b>Yao Chen<sup>#</sup></b></u>, Xinyu Chen, Qizhen Zhang, Cheng Chen, Weng-Fai Wong, Bingsheng He. RidgeWalker: Perfectly Pipelined Graph Random Walks on FPGAs. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/11408601/" target="_blank" rel="noopener">Paper</a><a class="pdf-link" href="papers/RidgeWalker.pdf" target="_blank" rel="noopener">PDF</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-tan2026ridgewalker">BibTeX</button></span><div class="bib-panel" id="bib-tan2026ridgewalker" hidden><pre>@inproceedings{tan2026ridgewalker,
+  author    = {Tan, Hongshi and Chen, Yao and Chen, Xinyu and Zhang, Qizhen and
+               Chen, Cheng and Wong, Weng-Fai and He, Bingsheng},
+  title     = {{RidgeWalker}: Perfectly Pipelined Graph Random Walks on {FPGAs}},
+  booktitle = {IEEE International Symposium on High-Performance Computer
+               Architecture (HPCA)},
+  year      = {2026},
+  pages     = {1--15},
+  publisher = {IEEE},
+  doi       = {10.1109/HPCA68181.2026.11408601}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[MICRO'25]</b> <u><b>Yao Chen</b></u>, Cheng Gong, Bingsheng He. HiPACK: Efficient Sub-8-Bit Direct Convolution with SIMD and Bitwise Management. <span class="pub-links"><a href="https://dl.acm.org/doi/10.1145/3725843.3756124" target="_blank" rel="noopener">Paper</a><a class="pdf-link" href="papers/hipack.pdf" target="_blank" rel="noopener">PDF</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-chen2025hipack">BibTeX</button></span><div class="bib-panel" id="bib-chen2025hipack" hidden><pre>@inproceedings{chen2025hipack,
+  author    = {Chen, Yao and Gong, Cheng and He, Bingsheng},
+  title     = {{HiPACK}: Efficient Sub-8-Bit Direct Convolution with {SIMD} and
+               Bitwise Management},
+  booktitle = {IEEE/ACM International Symposium on Microarchitecture (MICRO)},
+  year      = {2025},
+  pages     = {1579--1591},
+  publisher = {ACM},
+  doi       = {10.1145/3725843.3756124}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[KDD'25]</b> Silin Zhou, <u><b>Yao Chen<sup>#</sup></b></u>, Shuo Shang<sup>#</sup>, Lisi Chen, Bingsheng He, and Ryosuke Shibasaki. Blurred Encoding for Trajectory Representation Learning. <span class="pub-links"><a href="https://dl.acm.org/doi/10.1145/3711896.3736861" target="_blank" rel="noopener">Paper</a><a class="pdf-link" href="papers/BlurredEncoding.pdf" target="_blank" rel="noopener">PDF</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-zhou2025blurred">BibTeX</button></span><div class="bib-panel" id="bib-zhou2025blurred" hidden><pre>@inproceedings{zhou2025blurred,
+  author    = {Zhou, Silin and Chen, Yao and Shang, Shuo and Chen, Lisi and He,
+               Bingsheng and Shibasaki, Ryosuke},
+  title     = {Blurred Encoding for Trajectory Representation Learning},
+  booktitle = {ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)},
+  year      = {2025},
+  pages     = {4132--4143},
+  publisher = {ACM},
+  doi       = {10.1145/3711896.3736861}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[DAC'25]</b> <u><b>Yao Chen</b></u>, Feng Yu, Di Wu, Weng-Fai Wong, and Bingsheng He. Configurable DSP-Based CAM Architecture for Data-Intensive Applications on FPGAs. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/11132888/" target="_blank" rel="noopener">Paper</a><a class="pdf-link" href="papers/dspcam.pdf" target="_blank" rel="noopener">PDF</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-chen2025configurable">BibTeX</button></span><div class="bib-panel" id="bib-chen2025configurable" hidden><pre>@inproceedings{chen2025configurable,
+  author    = {Chen, Yao and Yu, Feng and Wu, Di and Wong, Weng-Fai and He,
+               Bingsheng},
+  title     = {Configurable {DSP}-Based {CAM} Architecture for Data-Intensive
+               Applications on {FPGAs}},
+  booktitle = {ACM/IEEE Design Automation Conference (DAC)},
+  year      = {2025},
+  pages     = {1--7},
+  publisher = {IEEE},
+  doi       = {10.1109/DAC63849.2025.11132888}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[SIGMOD'25]</b> Feng Yu, Hongshi Tan, Xinyu Chen, <u><b>Yao Chen<sup>#</sup></b></u>, Weng-Fai Wong, and Bingsheng He. Clementi: Efficient Load Balancing and Communication Overlap for Multi-FPGA Graph Processing. <span class="pub-links"><a href="https://dl.acm.org/doi/10.1145/3725275" target="_blank" rel="noopener">Paper</a><a class="pdf-link" href="papers/Clementi.pdf" target="_blank" rel="noopener">PDF</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-yu2025clementi">BibTeX</button></span><div class="bib-panel" id="bib-yu2025clementi" hidden><pre>@inproceedings{yu2025clementi,
+  author    = {Yu, Feng and Tan, Hongshi and Chen, Xinyu and Chen, Yao and Wong,
+               Weng-Fai and He, Bingsheng},
+  title     = {Clementi: Efficient Load Balancing and Communication Overlap for
+               Multi-{FPGA} Graph Processing},
+  booktitle = {ACM SIGMOD International Conference on Management of Data (SIGMOD)},
+  year      = {2025},
+  pages     = {1--27},
+  publisher = {ACM},
+  doi       = {10.1145/3725275}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[NAACL'25]</b> Borui Xu, Zeyi Wen, <u><b>Yao Chen<sup>#</sup></b></u>, Weiguo Liu<sup>#</sup>, and Bingsheng He. Evaluating Small Language Models for News Summarization: Implications and Factors Influencing Performance. <span class="pub-links"><a href="https://aclanthology.org/2025.naacl-long.253" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-xu2025evaluating">BibTeX</button></span><div class="bib-panel" id="bib-xu2025evaluating" hidden><pre>@inproceedings{xu2025evaluating,
+  author    = {Xu, Borui and Wen, Zeyi and Chen, Yao and Liu, Weiguo and He,
+               Bingsheng},
+  title     = {Evaluating Small Language Models for News Summarization:
+               Implications and Factors Influencing Performance},
+  booktitle = {Conference of the North American Chapter of the Association for
+               Computational Linguistics (NAACL)},
+  year      = {2025},
+  pages     = {4909--4922},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2025.naacl-long.253}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[SIGMOD'25]</b> Jixian Su, Chiyu Hao, Shixuan Sun, Hao Zhang, Sen Gao, Jiaxin Jiang, <u><b>Yao Chen</b></u>, Chenyi Zhang, Bingsheng He, and Minyi Guo. Revisiting the Design of In-Memory Dynamic Graph Storage. <span class="pub-links"><a href="https://dl.acm.org/doi/10.1145/3709720" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-su2025revisiting">BibTeX</button></span><div class="bib-panel" id="bib-su2025revisiting" hidden><pre>@inproceedings{su2025revisiting,
+  author    = {Su, Jixian and Hao, Chiyu and Sun, Shixuan and Zhang, Hao and Gao,
+               Sen and Jiang, Jiaxin and Chen, Yao and Zhang, Chenyi and He,
+               Bingsheng and Guo, Minyi},
+  title     = {Revisiting the Design of In-Memory Dynamic Graph Storage},
+  booktitle = {ACM SIGMOD International Conference on Management of Data (SIGMOD)},
+  year      = {2025},
+  pages     = {1--27},
+  publisher = {ACM},
+  doi       = {10.1145/3709720}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[ICDE'25]</b> Yujian Fu, Cheng Chen, <u><b>Yao Chen</b></u>, Weng-Fai Wong, Bingsheng He. Vista: Vector Indexing and Search for Large-scale Imbalanced Datasets. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/11112943/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-fu2025vista">BibTeX</button></span><div class="bib-panel" id="bib-fu2025vista" hidden><pre>@inproceedings{fu2025vista,
+  author    = {Fu, Yujian and Chen, Cheng and Chen, Yao and Wong, Weng-Fai and He,
+               Bingsheng},
+  title     = {Vista: Vector Indexing and Search for Large-scale Imbalanced
+               Datasets},
+  booktitle = {IEEE International Conference on Data Engineering (ICDE)},
+  year      = {2025},
+  pages     = {543--556},
+  publisher = {IEEE},
+  doi       = {10.1109/ICDE65448.2025.00047}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[KDD'25]</b> Borui Xu, Zeyi Wen, <u><b>Yao Chen<sup>#</sup></b></u>, Weiguo Liu<sup>#</sup>, and Bingsheng He. ScalaGBM: Memory Efficient GBDT training for high-dimensional data on GPU. <span class="pub-links"><a href="https://dl.acm.org/doi/10.1145/3690624.3709271" target="_blank" rel="noopener">Paper</a><a class="pdf-link" href="papers/ScalaGBM.pdf" target="_blank" rel="noopener">PDF</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-xu2025scalagbm">BibTeX</button></span><div class="bib-panel" id="bib-xu2025scalagbm" hidden><pre>@inproceedings{xu2025scalagbm,
+  author    = {Xu, Borui and Wen, Zeyi and Chen, Yao and Liu, Weiguo and He,
+               Bingsheng},
+  title     = {{ScalaGBM}: Memory Efficient {GBDT} training for high-dimensional
+               data on {GPU}},
+  booktitle = {ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)},
+  year      = {2025},
+  pages     = {1669--1678},
+  publisher = {ACM},
+  doi       = {10.1145/3690624.3709271}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[ECCV'24]</b> Cheng Gong, <u><b>Yao Chen<sup>#</sup></b></u>, Qiuyang Luo, Ye Lu, Tao Li, Yuzhi Zhang, Yufei Sun<sup>#</sup>, Le Zhang. Deep Feature Surgery: Towards Accurate and Efficient Multi-Exit Networks. <span class="pub-links"><a href="https://link.springer.com/10.1007/978-3-031-72967-6_24" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-gong2024deep">BibTeX</button></span><div class="bib-panel" id="bib-gong2024deep" hidden><pre>@inproceedings{gong2024deep,
+  author    = {Gong, Cheng and Chen, Yao and Luo, Qiuyang and Lu, Ye and Li, Tao
+               and Zhang, Yuzhi and Sun, Yufei and Zhang, Le},
+  title     = {Deep Feature Surgery: Towards Accurate and Efficient Multi-Exit
+               Networks},
+  booktitle = {European Conference on Computer Vision (ECCV)},
+  year      = {2024},
+  pages     = {435--451},
+  publisher = {Springer},
+  doi       = {10.1007/978-3-031-72967-6_24}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[SIGMOD'24]</b> Qiange Wang, <u><b>Yao Chen</b></u>, Weng-Fai Wong, Bingsheng He. HongTu: Scalable Full-Graph GNN Training on Multiple GPUs. <span class="pub-links"><a href="https://dl.acm.org/doi/10.1145/3626733" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-wang2024hongtu">BibTeX</button></span><div class="bib-panel" id="bib-wang2024hongtu" hidden><pre>@inproceedings{wang2024hongtu,
+  author    = {Wang, Qiange and Chen, Yao and Wong, Weng-Fai and He, Bingsheng},
+  title     = {{HongTu}: Scalable Full-Graph {GNN} Training on Multiple {GPUs}},
+  booktitle = {ACM SIGMOD International Conference on Management of Data (SIGMOD)},
+  year      = {2024},
+  pages     = {1--27},
+  publisher = {ACM},
+  doi       = {10.1145/3626733}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[SIGMOD'23]</b> Hongshi Tan, Xinyu Chen, <u><b>Yao Chen<sup>#</sup></b></u>, Bingsheng He<sup>#</sup>, Weng-Fai Wong. LightRW: FPGA Accelerated Graph Dynamic Random Walks. (Passed Artifact Evaluation) <span class="pub-links"><a href="https://dl.acm.org/doi/10.1145/3588944" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-tan2023lightrw">BibTeX</button></span><div class="bib-panel" id="bib-tan2023lightrw" hidden><pre>@inproceedings{tan2023lightrw,
+  author    = {Tan, Hongshi and Chen, Xinyu and Chen, Yao and He, Bingsheng and
+               Wong, Weng-Fai},
+  title     = {{LightRW}: {FPGA} Accelerated Graph Dynamic Random Walks},
+  booktitle = {ACM SIGMOD International Conference on Management of Data (SIGMOD)},
+  year      = {2023},
+  pages     = {1--27},
+  publisher = {ACM},
+  doi       = {10.1145/3588944}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[MICRO'22]</b> Xinyu Chen, <u><b>Yao Chen</b></u>, Feng Cheng, Hongshi Tan, Weng-Fai Wong, Bingsheng He. ReGraph: Scaling Graph Processing on HBM-enabled FPGAs with Heterogeneous Pipelines. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/9923781/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-chen2022regraph">BibTeX</button></span><div class="bib-panel" id="bib-chen2022regraph" hidden><pre>@inproceedings{chen2022regraph,
+  author    = {Chen, Xinyu and Chen, Yao and Cheng, Feng and Tan, Hongshi and Wong,
+               Weng-Fai and He, Bingsheng},
+  title     = {{ReGraph}: Scaling Graph Processing on {HBM}-enabled {FPGAs} with
+               Heterogeneous Pipelines},
+  booktitle = {IEEE/ACM International Symposium on Microarchitecture (MICRO)},
+  year      = {2022},
+  pages     = {1342--1358},
+  publisher = {IEEE},
+  doi       = {10.1109/MICRO56248.2022.00092}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[ASP-DAC'22]</b> Xinheng Liu*, <u><b>Yao Chen</b></u>*, Junhao Pan, Jinjun Xiong, Deming Chen. HiKonv: High throughput quantized convolution with novel bit-wise management and computation. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/9712553/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-liu2022hikonv">BibTeX</button></span><div class="bib-panel" id="bib-liu2022hikonv" hidden><pre>@inproceedings{liu2022hikonv,
+  author    = {Liu, Xinheng and Chen, Yao and Pan, Junhao and Xiong, Jinjun and
+               Chen, Deming},
+  title     = {{HiKonv}: High throughput quantized convolution with novel bit-wise
+               management and computation},
+  booktitle = {Asia and South Pacific Design Automation Conference (ASP-DAC)},
+  year      = {2022},
+  pages     = {140--146},
+  publisher = {IEEE},
+  doi       = {10.1109/ASP-DAC52403.2022.9712553}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[WACV'22]</b> Prakhar Ganesh*, <u><b>Yao Chen</b></u>*, David Yin Yang, Marianne Winslett, Deming Chen. YOLO-ReT: Towards high accuracy real-time object detection on edge GPUs. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/9706815/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-ganesh2022yolo">BibTeX</button></span><div class="bib-panel" id="bib-ganesh2022yolo" hidden><pre>@inproceedings{ganesh2022yolo,
+  author    = {Ganesh, Prakhar and Chen, Yao and Yang, David Yin and Winslett,
+               Marianne and Chen, Deming},
+  title     = {{YOLO}-{ReT}: Towards high accuracy real-time object detection on
+               edge {GPUs}},
+  booktitle = {IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+  year      = {2022},
+  pages     = {1311--1321},
+  publisher = {IEEE},
+  doi       = {10.1109/WACV51458.2022.00138}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[ASAP'22]</b> Xinheng Liu, <u><b>Yao Chen</b></u>, Cong Hao, Ashutosh Dhar, Deming Chen. WinoCNN: Kernel sharing winograd systolic array for efficient convolutional neural network acceleration on FPGAs. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/9516657/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-liu2021winocnn">BibTeX</button></span><div class="bib-panel" id="bib-liu2021winocnn" hidden><pre>@inproceedings{liu2021winocnn,
+  author    = {Liu, Xinheng and Chen, Yao and Hao, Cong and Dhar, Ashutosh and
+               Chen, Deming},
+  title     = {{WinoCNN}: Kernel sharing winograd systolic array for efficient
+               convolutional neural network acceleration on {FPGAs}},
+  booktitle = {IEEE International Conference on Application-Specific Systems,
+               Architectures and Processors (ASAP)},
+  year      = {2021},
+  pages     = {258--265},
+  publisher = {IEEE},
+  doi       = {10.1109/ASAP52443.2021.00045}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[ICS'21]</b> Hongshi Tan, Xinyu Chen, <u><b>Yao Chen</b></u>, Wengfai Wong, Bingsheng He. ThundeRiNG: Generating multiple independent random number sequences on FPGAs. <span class="pub-links"><a href="https://dl.acm.org/doi/10.1145/3447818.3461664" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-tan2021thundering">BibTeX</button></span><div class="bib-panel" id="bib-tan2021thundering" hidden><pre>@inproceedings{tan2021thundering,
+  author    = {Tan, Hongshi and Chen, Xinyu and Chen, Yao and Wong, Wengfai and He,
+               Bingsheng},
+  title     = {{ThundeRiNG}: Generating multiple independent random number
+               sequences on {FPGAs}},
+  booktitle = {ACM International Conference on Supercomputing (ICS)},
+  year      = {2021},
+  pages     = {115--126},
+  publisher = {ACM},
+  doi       = {10.1145/3447818.3461664}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[GLSVLSI'21]</b> <u><b>Yao Chen</b></u>, Cole Hawkins, Kaiqi Zhang, Zheng Zhang, Cong Hao. 3U-EdgeAI: Ultra-low memory training, ultra-low bitwidth quantization, and ultra-low latency acceleration. <span class="pub-links"><a href="https://dl.acm.org/doi/10.1145/3453688.3461738" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-chen2021edgeai">BibTeX</button></span><div class="bib-panel" id="bib-chen2021edgeai" hidden><pre>@inproceedings{chen2021edgeai,
+  author    = {Chen, Yao and Hawkins, Cole and Zhang, Kaiqi and Zhang, Zheng and
+               Hao, Cong},
+  title     = {3U-{EdgeAI}: Ultra-low memory training, ultra-low bitwidth
+               quantization, and ultra-low latency acceleration},
+  booktitle = {ACM Great Lakes Symposium on VLSI (GLSVLSI)},
+  year      = {2021},
+  pages     = {157--162},
+  publisher = {ACM},
+  doi       = {10.1145/3453688.3461738}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[DAC'21]</b> Lixiang Li, <u><b>Yao Chen</b></u>, Zacharie Zirnheld, Pan Li, Cong Hao. MELOPPR: Software/hardware co-design for memory-efficient low-latency personalized pagerank. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/9586129/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-li2021meloppr">BibTeX</button></span><div class="bib-panel" id="bib-li2021meloppr" hidden><pre>@inproceedings{li2021meloppr,
+  author    = {Li, Lixiang and Chen, Yao and Zirnheld, Zacharie and Li, Pan and
+               Hao, Cong},
+  title     = {{MELOPPR}: Software/hardware co-design for memory-efficient
+               low-latency personalized pagerank},
+  booktitle = {ACM/IEEE Design Automation Conference (DAC)},
+  year      = {2021},
+  pages     = {601--606},
+  publisher = {IEEE},
+  doi       = {10.1109/DAC18074.2021.9586129}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[DAC'21]</b> Xinyu Chen, Hongshi Tan, <u><b>Yao Chen</b></u>, Wengfai Wong, Bingsheng He, Deming Chen. Skew-oblivious data routing for data intensive applications on FPGAs with HLS. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/9586184/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-chen2021skew">BibTeX</button></span><div class="bib-panel" id="bib-chen2021skew" hidden><pre>@inproceedings{chen2021skew,
+  author    = {Chen, Xinyu and Tan, Hongshi and Chen, Yao and Wong, Wengfai and He,
+               Bingsheng and Chen, Deming},
+  title     = {Skew-oblivious data routing for data intensive applications on
+               {FPGAs} with {HLS}},
+  booktitle = {ACM/IEEE Design Automation Conference (DAC)},
+  year      = {2021},
+  pages     = {937--942},
+  publisher = {IEEE},
+  doi       = {10.1109/DAC18074.2021.9586184}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[FPGA'21]</b> Xinyu Chen, Hongshi Tan, <u><b>Yao Chen</b></u>, Wengfai Wong, Bingsheng He, Deming Chen. ThunderGP: HLS-based graph processing framework on FPGAs. (Passed Artifact Evaluation) <span class="pub-links"><a href="https://dl.acm.org/doi/10.1145/3431920.3439290" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-chen2021thundergp">BibTeX</button></span><div class="bib-panel" id="bib-chen2021thundergp" hidden><pre>@inproceedings{chen2021thundergp,
+  author    = {Chen, Xinyu and Tan, Hongshi and Chen, Yao and Wong, Wengfai and He,
+               Bingsheng and Chen, Deming},
+  title     = {{ThunderGP}: {HLS}-based graph processing framework on {FPGAs}},
+  booktitle = {ACM/SIGDA International Symposium on Field-Programmable Gate Arrays
+               (FPGA)},
+  year      = {2021},
+  pages     = {69--80},
+  publisher = {ACM},
+  doi       = {10.1145/3431920.3439290}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[GLSVLSI'20]</b> Cong Hao, <u><b>Yao Chen</b></u>, Xiaofan Zhang, Yuhong Li, Jinjun Xiong, Wen-mei Hwu, Deming Chen. Effective algorithm-accelerator co-design for AI solutions on edge devices. <span class="pub-links"><a href="https://dl.acm.org/doi/10.1145/3386263.3406956" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-hao2020effective">BibTeX</button></span><div class="bib-panel" id="bib-hao2020effective" hidden><pre>@inproceedings{hao2020effective,
+  author    = {Hao, Cong and Chen, Yao and Zhang, Xiaofan and Li, Yuhong and Xiong,
+               Jinjun and Hwu, Wen-mei and Chen, Deming},
+  title     = {Effective algorithm-accelerator co-design for {AI} solutions on edge
+               devices},
+  booktitle = {ACM Great Lakes Symposium on VLSI (GLSVLSI)},
+  year      = {2020},
+  pages     = {283--290},
+  publisher = {ACM},
+  doi       = {10.1145/3386263.3406956}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[ACL'20]</b> Ruichu Cai, Zhihao Liang, Boyan Xu, Zijian Li, Yuexing Hao, <u><b>Yao Chen</b></u>. TAG: Type-auxiliary guiding for code comment generation. <span class="pub-links"><a href="https://www.aclweb.org/anthology/2020.acl-main.27" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-cai2020tag">BibTeX</button></span><div class="bib-panel" id="bib-cai2020tag" hidden><pre>@inproceedings{cai2020tag,
+  author    = {Cai, Ruichu and Liang, Zhihao and Xu, Boyan and Li, Zijian and Hao,
+               Yuexing and Chen, Yao},
+  title     = {{TAG}: Type-auxiliary guiding for code comment generation},
+  booktitle = {Annual Meeting of the Association for Computational Linguistics
+               (ACL)},
+  year      = {2020},
+  pages     = {291--301},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2020.acl-main.27}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[ICDCS'20]</b> <u><b>Yao Chen</b></u>, Xin Long, Jiong He, Yuhang Chen, Hongshi Tan, Zhenxiang Zhang, Marianne Winslett, Deming Chen. HaoCL: Harnessing large-scale heterogeneous processors made easy. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/9355742/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-chen2020haocl">BibTeX</button></span><div class="bib-panel" id="bib-chen2020haocl" hidden><pre>@inproceedings{chen2020haocl,
+  author    = {Chen, Yao and Long, Xin and He, Jiong and Chen, Yuhang and Tan,
+               Hongshi and Zhang, Zhenxiang and Winslett, Marianne and Chen, Deming},
+  title     = {{HaoCL}: Harnessing large-scale heterogeneous processors made easy},
+  booktitle = {IEEE International Conference on Distributed Computing Systems
+               (ICDCS)},
+  year      = {2020},
+  pages     = {1231--1234},
+  publisher = {IEEE},
+  doi       = {10.1109/ICDCS47774.2020.00120}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[DAC'20]</b> Yuhong Li, Cong Hao, Xiaofan Zhang, Xinheng Liu, <u><b>Yao Chen</b></u>, Jinjun Xiong, Wen mei Hwu, Deming Chen. EDD: Efficient differentiable DNN architecture and implementation co-search for embedded AI solutions. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/9218749/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-li2020edd">BibTeX</button></span><div class="bib-panel" id="bib-li2020edd" hidden><pre>@inproceedings{li2020edd,
+  author    = {Li, Yuhong and Hao, Cong and Zhang, Xiaofan and Liu, Xinheng and
+               Chen, Yao and Xiong, Jinjun and Hwu, Wen mei and Chen, Deming},
+  title     = {{EDD}: Efficient differentiable {DNN} architecture and
+               implementation co-search for embedded {AI} solutions},
+  booktitle = {ACM/IEEE Design Automation Conference (DAC)},
+  year      = {2020},
+  pages     = {1--6},
+  publisher = {IEEE},
+  doi       = {10.1109/DAC18072.2020.9218749}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[CIDR'19]</b> Xinyu Chen, <u><b>Yao Chen</b></u>, Ronak Bajaj, Jiong He, Bingsheng He, Weng-Fai Wong, Deming Chen. Is FPGA useful for hash joins? Exploring hash joins on coupled CPU-FPGA architecture. <span class="pub-links"><a href="https://www.cidrdb.org/cidr2020/papers/p27-chen-cidr20.pdf" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-chen2020fpga">BibTeX</button></span><div class="bib-panel" id="bib-chen2020fpga" hidden><pre>@inproceedings{chen2020fpga,
+  author    = {Chen, Xinyu and Chen, Yao and Bajaj, Ronak and He, Jiong and He,
+               Bingsheng and Wong, Weng-Fai and Chen, Deming},
+  title     = {Is {FPGA} useful for hash joins? Exploring hash joins on coupled
+               {CPU}-{FPGA} architecture},
+  booktitle = {Conference on Innovative Data Systems Research (CIDR)},
+  year      = {2020},
+  url       = {https://www.cidrdb.org/cidr2020/papers/p27-chen-cidr20.pdf}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[ICCAD'19]</b> Cong Hao, <u><b>Yao Chen</b></u>, Xinheng Liu, Atif Sarwari, Daryl Sew, Ashutosh Dhar, Bryan Wu, Dongdong Fu, Jinjun Xiong, Wen-mei Hwu, Junli Gu, Deming Chen. NAIS: Neural architecture and implementation search and its applications in autonomous driving. (Invited) <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/8942055/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-hao2019nais">BibTeX</button></span><div class="bib-panel" id="bib-hao2019nais" hidden><pre>@inproceedings{hao2019nais,
+  author    = {Hao, Cong and Chen, Yao and Liu, Xinheng and Sarwari, Atif and Sew,
+               Daryl and Dhar, Ashutosh and Wu, Bryan and Fu, Dongdong and Xiong,
+               Jinjun and Hwu, Wen-mei and Gu, Junli and Chen, Deming},
+  title     = {{NAIS}: Neural architecture and implementation search and its
+               applications in autonomous driving},
+  booktitle = {IEEE/ACM International Conference on Computer-Aided Design (ICCAD)},
+  year      = {2019},
+  pages     = {1--8},
+  publisher = {IEEE},
+  doi       = {10.1109/ICCAD45719.2019.8942055}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[FPL'19]</b> Xinyu Chen, Ronak Bajaj, <u><b>Yao Chen</b></u>, Jiong He, Weng-Fai Wong, Bingsheng He, Deming Chen. On-the-fly parallel data shuffling for graph processing on OpenCL-based FPGAs. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/8892034/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-chen2019fly">BibTeX</button></span><div class="bib-panel" id="bib-chen2019fly" hidden><pre>@inproceedings{chen2019fly,
+  author    = {Chen, Xinyu and Bajaj, Ronak and Chen, Yao and He, Jiong and Wong,
+               Weng-Fai and He, Bingsheng and Chen, Deming},
+  title     = {On-the-fly parallel data shuffling for graph processing on
+               {OpenCL}-based {FPGAs}},
+  booktitle = {International Conference on Field Programmable Logic and
+               Applications (FPL)},
+  year      = {2019},
+  pages     = {67--73},
+  publisher = {IEEE},
+  doi       = {10.1109/FPL.2019.00020}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[ODML-CDNNR'19]</b> Xiaofan Zhang, Cong Hao, Yuhong Li, <u><b>Yao Chen</b></u>, Jinjun Xiong, Wen-mei Hwu, Deming Chen. A bi-directional co-design approach to enable deep learning on IoT devices. In Proceedings of the ICML 2019 Workshop, Joint Workshop on On-Device Machine Learning & Compact Deep Neural Network Representations. <span class="pub-links"><a href="https://arxiv.org/abs/1905.08369" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-zhang2019directional">BibTeX</button></span><div class="bib-panel" id="bib-zhang2019directional" hidden><pre>@inproceedings{zhang2019directional,
+  author    = {Zhang, Xiaofan and Hao, Cong and Li, Yuhong and Chen, Yao and Xiong,
+               Jinjun and Hwu, Wen-mei and Chen, Deming},
+  title     = {A bi-directional co-design approach to enable deep learning on {IoT}
+               devices},
+  booktitle = {ICML Workshop on On-Device Machine Learning and Compact Deep Neural
+               Network Representations (ODML-CDNNR)},
+  year      = {2019}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[ISVLSI'19]</b> <u><b>Yao Chen</b></u>, Kai Zhang, Cheng Gong, Cong Hao, Xiaofan Zhang, Tao Li, Deming Chen. T-DLA: An open-source deep learning accelerator for ternarized DNN models on embedded FPGA. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/8839554/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-chen2019dla">BibTeX</button></span><div class="bib-panel" id="bib-chen2019dla" hidden><pre>@inproceedings{chen2019dla,
+  author    = {Chen, Yao and Zhang, Kai and Gong, Cheng and Hao, Cong and Zhang,
+               Xiaofan and Li, Tao and Chen, Deming},
+  title     = {T-{DLA}: An open-source deep learning accelerator for ternarized
+               {DNN} models on embedded {FPGA}},
+  booktitle = {IEEE Computer Society Annual Symposium on VLSI (ISVLSI)},
+  year      = {2019},
+  pages     = {13--18},
+  publisher = {IEEE},
+  doi       = {10.1109/ISVLSI.2019.00012}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[IJCNN'19]</b> Cheng Gong, Tao Li, Ye Lu, Cong Hao, Xiaofan Zhang, Deming Chen, <u><b>Yao Chen</b></u>. μL2Q: An ultra-low loss quantization method for DNN compression. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/8851699/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-gong2019l2q">BibTeX</button></span><div class="bib-panel" id="bib-gong2019l2q" hidden><pre>@inproceedings{gong2019l2q,
+  author    = {Gong, Cheng and Li, Tao and Lu, Ye and Hao, Cong and Zhang, Xiaofan
+               and Chen, Deming and Chen, Yao},
+  title     = {μL2Q: An ultra-low loss quantization method for {DNN} compression},
+  booktitle = {International Joint Conference on Neural Networks (IJCNN)},
+  year      = {2019},
+  pages     = {1--8},
+  publisher = {IEEE},
+  doi       = {10.1109/IJCNN.2019.8851699}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[FPGA'19]</b> <u><b>Yao Chen</b></u>, Jiong He, Xiaofan Zhang, Cong Hao, Deming Chen. Cloud-DNN: An open framework for mapping DNN models to cloud FPGAs. <span class="pub-links"><a href="https://dl.acm.org/doi/10.1145/3289602.3293915" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-chen2019cloud">BibTeX</button></span><div class="bib-panel" id="bib-chen2019cloud" hidden><pre>@inproceedings{chen2019cloud,
+  author    = {Chen, Yao and He, Jiong and Zhang, Xiaofan and Hao, Cong and Chen,
+               Deming},
+  title     = {Cloud-{DNN}: An open framework for mapping {DNN} models to cloud
+               {FPGAs}},
+  booktitle = {ACM/SIGDA International Symposium on Field-Programmable Gate Arrays
+               (FPGA)},
+  year      = {2019},
+  pages     = {73--82},
+  publisher = {ACM},
+  doi       = {10.1145/3289602.3293915}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[ISCAS'19]</b> Huachao Xu, Jinlong Hu, <u><b>Yao Chen</b></u>, Guofeng Li, Chao Lu. Pico-ampere voltage references for iot systems. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/8702375/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-xu2019pico">BibTeX</button></span><div class="bib-panel" id="bib-xu2019pico" hidden><pre>@inproceedings{xu2019pico,
+  author    = {Xu, Huachao and Hu, Jinlong and Chen, Yao and Li, Guofeng and Lu,
+               Chao},
+  title     = {Pico-ampere voltage references for iot systems},
+  booktitle = {IEEE International Symposium on Circuits and Systems (ISCAS)},
+  year      = {2019},
+  pages     = {1--5},
+  publisher = {IEEE},
+  doi       = {10.1109/ISCAS.2019.8702375}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[BIBM'18]</b> <u><b>Yao Chen</b></u>, Libo Huang, Jiong He, Kunyao Zhao, Ruichu Cai, Zhifeng Hao. HASS: High accuracy spike sorting with wavelet package decomposition and mutual information. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/8621401/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-chen2018hass">BibTeX</button></span><div class="bib-panel" id="bib-chen2018hass" hidden><pre>@inproceedings{chen2018hass,
+  author    = {Chen, Yao and Huang, Libo and He, Jiong and Zhao, Kunyao and Cai,
+               Ruichu and Hao, Zhifeng},
+  title     = {{HASS}: High accuracy spike sorting with wavelet package
+               decomposition and mutual information},
+  booktitle = {IEEE International Conference on Bioinformatics and Biomedicine
+               (BIBM)},
+  year      = {2018},
+  pages     = {831--838},
+  publisher = {IEEE},
+  doi       = {10.1109/BIBM.2018.8621401}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[ICDCS'18]</b> Jiong He, <u><b>Yao Chen</b></u>, Tom Zhengjia Fu, Xin Long, Marianne Winslett, Liang You, Zhenjie Zhang. HaaS: Cloud-based real-time data analytics with heterogeneity-aware scheduling. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/8416365/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-he2018haas">BibTeX</button></span><div class="bib-panel" id="bib-he2018haas" hidden><pre>@inproceedings{he2018haas,
+  author    = {He, Jiong and Chen, Yao and Fu, Tom Zhengjia and Long, Xin and
+               Winslett, Marianne and You, Liang and Zhang, Zhenjie},
+  title     = {{HaaS}: Cloud-based real-time data analytics with
+               heterogeneity-aware scheduling},
+  booktitle = {IEEE International Conference on Distributed Computing Systems
+               (ICDCS)},
+  year      = {2018},
+  pages     = {1017--1028},
+  publisher = {IEEE},
+  doi       = {10.1109/ICDCS.2018.00102}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[ICSICT'18]</b> Huachao Xu, <u><b>Yao Chen</b></u>, Jinlong Hu, Hongkun Cai, Tao Du, Ke Liang, Guofeng Li. 110pA, 170ppm/V, -77dB@100hz voltage reference for IoT systems. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/8565638/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-xu2018ppm">BibTeX</button></span><div class="bib-panel" id="bib-xu2018ppm" hidden><pre>@inproceedings{xu2018ppm,
+  author    = {Xu, Huachao and Chen, Yao and Hu, Jinlong and Cai, Hongkun and Du,
+               Tao and Liang, Ke and Li, Guofeng},
+  title     = {110pA, 170ppm/V, -77dB@100hz voltage reference for {IoT} systems},
+  booktitle = {IEEE International Conference on Solid-State and Integrated Circuit
+               Technology (ICSICT)},
+  year      = {2018},
+  pages     = {1--3},
+  publisher = {IEEE},
+  doi       = {10.1109/ICSICT.2018.8565638}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[ICSICT'18]</b> Huachao Xu, <u><b>Yao Chen</b></u>, Jinlong Hu, Tao Du, Hongkun Cai, Ke Liang, Guofeng Li. 73 pA, 250 ppm/v, -74db@100hz voltage reference using one type of MOSFETs. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/8564964/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-xu2018ppma">BibTeX</button></span><div class="bib-panel" id="bib-xu2018ppma" hidden><pre>@inproceedings{xu2018ppma,
+  author    = {Xu, Huachao and Chen, Yao and Hu, Jinlong and Du, Tao and Cai,
+               Hongkun and Liang, Ke and Li, Guofeng},
+  title     = {73 pA, 250 ppm/v, -74db@100hz voltage reference using one type of
+               {MOSFETs}},
+  booktitle = {IEEE International Conference on Solid-State and Integrated Circuit
+               Technology (ICSICT)},
+  year      = {2018},
+  pages     = {1--3},
+  publisher = {IEEE},
+  doi       = {10.1109/ICSICT.2018.8564964}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[ICCSS'18]</b> Jinlong Hu, Huachao Xu, Tao Du, Guofeng Li, <u><b>Yao Chen</b></u>. Anovel1.03ppm/°C wide temperature range curvature compensated bandgap voltage reference. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/8525967/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-hu2018anovel1">BibTeX</button></span><div class="bib-panel" id="bib-hu2018anovel1" hidden><pre>@inproceedings{hu2018anovel1,
+  author    = {Hu, Jinlong and Xu, Huachao and Du, Tao and Li, Guofeng and Chen,
+               Yao},
+  title     = {Anovel1.03ppm/°C wide temperature range curvature compensated
+               bandgap voltage reference},
+  booktitle = {IEEE International Conference on Circuits, System and Simulation
+               (ICCSS)},
+  year      = {2018},
+  pages     = {22--26},
+  publisher = {IEEE},
+  doi       = {10.1109/CIRSYSSIM.2018.8525967}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[ISVLSI'16]</b> Tan Nguyen, <u><b>Yao Chen</b></u>, Kyle Rupnow, Swathi T. Gurumani, Deming Chen. SoC, NoC and hierarchical bus implementations of applications on FPGAs using the FCUDA flow. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/7560276/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-nguyen2016soc">BibTeX</button></span><div class="bib-panel" id="bib-nguyen2016soc" hidden><pre>@inproceedings{nguyen2016soc,
+  author    = {Nguyen, Tan and Chen, Yao and Rupnow, Kyle and Gurumani, Swathi T.
+               and Chen, Deming},
+  title     = {{SoC}, {NoC} and hierarchical bus implementations of applications on
+               {FPGAs} using the {FCUDA} flow},
+  booktitle = {IEEE Computer Society Annual Symposium on VLSI (ISVLSI)},
+  year      = {2016},
+  pages     = {661--666},
+  publisher = {IEEE},
+  doi       = {10.1109/ISVLSI.2016.131}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[FPGA'16]</b> Xinheng Liu, <u><b>Yao Chen</b></u>, Tan Nguyen, Swathi Gurumani, Kyle Rupnow, Deming Chen. High level synthesis of complex applications: An h.264 video decoder. <span class="pub-links"><a href="https://dl.acm.org/doi/10.1145/2847263.2847274" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-liu2016high">BibTeX</button></span><div class="bib-panel" id="bib-liu2016high" hidden><pre>@inproceedings{liu2016high,
+  author    = {Liu, Xinheng and Chen, Yao and Nguyen, Tan and Gurumani, Swathi and
+               Rupnow, Kyle and Chen, Deming},
+  title     = {High level synthesis of complex applications: An h.264 video decoder},
+  booktitle = {ACM/SIGDA International Symposium on Field-Programmable Gate Arrays
+               (FPGA)},
+  year      = {2016},
+  pages     = {224--233},
+  publisher = {ACM},
+  doi       = {10.1145/2847263.2847274}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[ASICON'15]</b> Liwei Yang, <u><b>Yao Chen</b></u>, Wei Zuo, Tan Nguyen, Swathi T. Gurumani, Kyle Rupnow, Deming Chen. System-level design solutions: Enabling the IoT explosion. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/7517023/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-yang2015system">BibTeX</button></span><div class="bib-panel" id="bib-yang2015system" hidden><pre>@inproceedings{yang2015system,
+  author    = {Yang, Liwei and Chen, Yao and Zuo, Wei and Nguyen, Tan and Gurumani,
+               Swathi T. and Rupnow, Kyle and Chen, Deming},
+  title     = {System-level design solutions: Enabling the {IoT} explosion},
+  booktitle = {IEEE International Conference on ASIC (ASICON)},
+  year      = {2015},
+  pages     = {1--4},
+  publisher = {IEEE},
+  doi       = {10.1109/ASICON.2015.7517023}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[FCCM'14]</b> Swathi T. Gurumani, Jacob Tolar, <u><b>Yao Chen</b></u>, Yun Liang, Kyle Rupnow, Deming Chen. Integrated CUDA-to-FPGA synthesis with Network-on-Chip. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/6861576/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-gurumani2014integrated">BibTeX</button></span><div class="bib-panel" id="bib-gurumani2014integrated" hidden><pre>@inproceedings{gurumani2014integrated,
+  author    = {Gurumani, Swathi T. and Tolar, Jacob and Chen, Yao and Liang, Yun
+               and Rupnow, Kyle and Chen, Deming},
+  title     = {Integrated {CUDA}-to-{FPGA} synthesis with Network-on-Chip},
+  booktitle = {IEEE Annual International Symposium on Field-Programmable Custom
+               Computing Machines (FCCM)},
+  year      = {2014},
+  pages     = {21--24},
+  publisher = {IEEE},
+  doi       = {10.1109/FCCM.2014.14}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
   </ol>
 
   <h2>
@@ -112,20 +601,170 @@
     </font>
   </h2>
   <ol>
-    <li><b>[TKDE'26]</b> Yujian Fu, Cheng Chen, <u><b>Yao Chen</b></u>, Weng-Fai Wong, Bingsheng He. Geometric Partition for Billion-Scale Approximate Nearest Neighbor Search.</li>
-    <li><b>[TKDE'25]</b> Qiange Wang, <u><b>Yao Chen</b></u>, Weng-Fai Wong, Bingsheng He. <a href="https://ieeexplore.ieee.org/abstract/document/10955266/" target="_blank" rel="noopener">Scalable and Load-Balanced Full-Graph GNN Training on Multiple GPUs</a>.</li>
-    <li><b>[TC'25]</b> Kaihua Fu, Quan Chen, Jiuchen Shi, Bingsheng He, <u><b>Yao Chen</b></u>, Weng-fai Wong, Wei Wang, and Minyi Guo. QoS Awareness and Improved Throughput of Point Cloud Services with Dynamic Workloads.</li>
-    <li><b>[TPDS'25]</b> Jiazhi Jiang, <u><b>Yao Chen<sup>#</sup></b></u>, Zining Zhang, Bingsheng He, Pinyi Luo, Mian Lu, Yuqiang Chen, Hongbin Zhang, Jiansu Du, Dan Huang<sup>#</sup>, Yutong Lu. Efficient KV Cache Spillover Management on Memory-Constrained GPU for LLM Inference.</li>
-    <li><b>[TACO'24]</b> Kunpeng Xie, Ye Lu, Xinyu He, Dezhi Yi, Huijuan Dong, <u><b>Yao Chen</b></u>. Winols: A Large-Tiling Sparse Winograd CNN Accelerator on FPGAs.</li>
-    <li><b>[TPDS'23]</b> Zining Zhang, <u><b>Yao Chen</b></u>, Bingsheng He, Zhenjie Zhang. NIOT: A Novel Inference Optimization of Transformers on Modern CPUs.</li>
-    <li><b>[TRETS'22]</b> Xinyu Chen, Feng Cheng, Hongshi Tan, <u><b>Yao Chen</b></u>, Bingsheng He, Weng-Fai Wong, Deming Chen. ThunderGP: Resource-Efficient Graph Processing Framework on FPGAs with HLS.</li>
-    <li><b>[TACL'21]</b> Prakhar Ganesh*, <u><b>Yao Chen</b></u>*, Xin Lou, Mohammad Ali Khan, Yin Yang, Deming Chen, Marianne Winslett, Hassan Sajjad, Preslav Nakov. Compressing large-scale transformer-based models: A case study on BERT.</li>
-    <li><b>[TSG'20]</b> Prakhar Ganesh, Xin Lou, <u><b>Yao Chen</b></u>, Rui Tan, David K.Y. Yau, Deming Chen, Marianne Winslett. Learning-based simultaneous detection and characterization of time delay attack in cyber-physical systems.</li>
-    <li><b>[TC'20]</b> Cheng Gong, <u><b>Yao Chen</b></u>, Ye Lu, Tao Li, Cong Hao, Deming Chen. Vecq: Minimal loss DNN model compression with vectorized weight quantization.</li>
-    <li><b>[TNanoBio'19]</b> Libo Huang, Bingo Wing-Kuen Ling, Ruichu Cai, Yan Zeng, Jiong He, <u><b>Yao Chen</b></u>. WMsorting: Wavelet packets decomposition and mutual information based spike sorting method.</li>
-    <li><b>[FGCS'18]</b> Jihe Wang, Danghui Wang, Meikang Qiu, <u><b>Yao Chen</b></u>, Bing Guo. A locality-aware shuffle optimization on fat-tree data centers.</li>
-    <li><b>[TCAD'16]</b> Ying Chen, Tan Nguyen, <u><b>Yao Chen</b></u>, Swathi T. Gurumani, Yun Liang, Kyle Rupnow, Jason Cong, Wen-mei Hwu, Deming Chen. FCUDA-HB: Hierarchical and scalable bus architecture generation on FPGAs with the FCUDA flow.</li>
-    <li><b>[TVLSI'16]</b> <u><b>Yao Chen</b></u>, Swathi Gurumani, Yun Liang, Guofeng Li, Donghui Guo, Kyle Rupnow, Deming Chen. FCUDA-NoC: A scalable and efficient network-on-chip implementation for the CUDA-to-FPGA flow.</li>
+    <li><b>[TKDE'26]</b> Yujian Fu, Cheng Chen, <u><b>Yao Chen</b></u>, Weng-Fai Wong, Bingsheng He. Geometric Partition for Billion-Scale Approximate Nearest Neighbor Search. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/11410097/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-fu2026geometric">BibTeX</button></span><div class="bib-panel" id="bib-fu2026geometric" hidden><pre>@article{fu2026geometric,
+  author  = {Fu, Yujian and Chen, Cheng and Chen, Yao and Wong, Weng-Fai and He,
+             Bingsheng},
+  title   = {Geometric Partition for Billion-Scale Approximate Nearest Neighbor
+             Search},
+  journal = {IEEE Transactions on Knowledge and Data Engineering},
+  year    = {2026},
+  volume  = {38},
+  number  = {5},
+  pages   = {2865--2879},
+  doi     = {10.1109/TKDE.2026.3667997}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[TKDE'25]</b> Qiange Wang, <u><b>Yao Chen</b></u>, Weng-Fai Wong, Bingsheng He. Scalable and Load-Balanced Full-Graph GNN Training on Multiple GPUs. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/10955266/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-wang2025scalable">BibTeX</button></span><div class="bib-panel" id="bib-wang2025scalable" hidden><pre>@article{wang2025scalable,
+  author  = {Wang, Qiange and Chen, Yao and Wong, Weng-Fai and He, Bingsheng},
+  title   = {Scalable and Load-Balanced Full-Graph {GNN} Training on Multiple
+             {GPUs}},
+  journal = {IEEE Transactions on Knowledge and Data Engineering},
+  year    = {2025},
+  pages   = {1--15},
+  doi     = {10.1109/TKDE.2025.3558641}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[TC'25]</b> Kaihua Fu, Quan Chen, Jiuchen Shi, Bingsheng He, <u><b>Yao Chen</b></u>, Weng-fai Wong, Wei Wang, and Minyi Guo. QoS Awareness and Improved Throughput of Point Cloud Services with Dynamic Workloads. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/11313795/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-fu2025qos">BibTeX</button></span><div class="bib-panel" id="bib-fu2025qos" hidden><pre>@article{fu2025qos,
+  author  = {Fu, Kaihua and Chen, Quan and Shi, Jiuchen and He, Bingsheng and Chen,
+             Yao and Wong, Weng-fai and Wang, Wei and Guo, Minyi},
+  title   = {{QoS} Awareness and Improved Throughput of Point Cloud Services with
+             Dynamic Workloads},
+  journal = {IEEE Transactions on Computers},
+  year    = {2025},
+  volume  = {75},
+  number  = {3},
+  pages   = {1141--1155},
+  doi     = {10.1109/TC.2025.3648132}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[TPDS'25]</b> Jiazhi Jiang, <u><b>Yao Chen<sup>#</sup></b></u>, Zining Zhang, Bingsheng He, Pinyi Luo, Mian Lu, Yuqiang Chen, Hongbin Zhang, Jiansu Du, Dan Huang<sup>#</sup>, Yutong Lu. Efficient KV Cache Spillover Management on Memory-Constrained GPU for LLM Inference. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/11223035/" target="_blank" rel="noopener">Paper</a><a class="pdf-link" href="papers/KVSpillOver-compressed.pdf" target="_blank" rel="noopener">PDF</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-jiang2025efficient">BibTeX</button></span><div class="bib-panel" id="bib-jiang2025efficient" hidden><pre>@article{jiang2025efficient,
+  author  = {Jiang, Jiazhi and Chen, Yao and Zhang, Zining and He, Bingsheng and
+             Luo, Pinyi and Lu, Mian and Chen, Yuqiang and Zhang, Hongbin and Du,
+             Jiansu and Huang, Dan and Lu, Yutong},
+  title   = {Efficient {KV} Cache Spillover Management on Memory-Constrained {GPU}
+             for {LLM} Inference},
+  journal = {IEEE Transactions on Parallel and Distributed Systems},
+  year    = {2025},
+  volume  = {37},
+  number  = {1},
+  pages   = {90--105},
+  doi     = {10.1109/TPDS.2025.3626974}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[TACO'24]</b> Kunpeng Xie, Ye Lu, Xinyu He, Dezhi Yi, Huijuan Dong, <u><b>Yao Chen</b></u>. Winols: A Large-Tiling Sparse Winograd CNN Accelerator on FPGAs. <span class="pub-links"><a href="https://dl.acm.org/doi/10.1145/3643682" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-xie2024winols">BibTeX</button></span><div class="bib-panel" id="bib-xie2024winols" hidden><pre>@article{xie2024winols,
+  author  = {Xie, Kunpeng and Lu, Ye and He, Xinyu and Yi, Dezhi and Dong, Huijuan
+             and Chen, Yao},
+  title   = {Winols: A Large-Tiling Sparse Winograd {CNN} Accelerator on {FPGAs}},
+  journal = {ACM Transactions on Architecture and Code Optimization},
+  year    = {2024},
+  volume  = {21},
+  number  = {2},
+  pages   = {1--24},
+  doi     = {10.1145/3643682}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[TPDS'23]</b> Zining Zhang, <u><b>Yao Chen</b></u>, Bingsheng He, Zhenjie Zhang. NIOT: A Novel Inference Optimization of Transformers on Modern CPUs. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/10107474/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-zhang2023niot">BibTeX</button></span><div class="bib-panel" id="bib-zhang2023niot" hidden><pre>@article{zhang2023niot,
+  author  = {Zhang, Zining and Chen, Yao and He, Bingsheng and Zhang, Zhenjie},
+  title   = {{NIOT}: A Novel Inference Optimization of Transformers on Modern
+             {CPUs}},
+  journal = {IEEE Transactions on Parallel and Distributed Systems},
+  year    = {2023},
+  volume  = {34},
+  number  = {6},
+  pages   = {1982--1995},
+  doi     = {10.1109/TPDS.2023.3269530}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[TRETS'22]</b> Xinyu Chen, Feng Cheng, Hongshi Tan, <u><b>Yao Chen</b></u>, Bingsheng He, Weng-Fai Wong, Deming Chen. ThunderGP: Resource-Efficient Graph Processing Framework on FPGAs with HLS. <span class="pub-links"><a href="https://dl.acm.org/doi/10.1145/3517141" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-chen2022thundergp">BibTeX</button></span><div class="bib-panel" id="bib-chen2022thundergp" hidden><pre>@article{chen2022thundergp,
+  author  = {Chen, Xinyu and Cheng, Feng and Tan, Hongshi and Chen, Yao and He,
+             Bingsheng and Wong, Weng-Fai and Chen, Deming},
+  title   = {{ThunderGP}: Resource-Efficient Graph Processing Framework on {FPGAs}
+             with {HLS}},
+  journal = {ACM Transactions on Reconfigurable Technology and Systems},
+  year    = {2022},
+  volume  = {15},
+  number  = {4},
+  pages   = {1--31},
+  doi     = {10.1145/3517141}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[TACL'21]</b> Prakhar Ganesh*, <u><b>Yao Chen</b></u>*, Xin Lou, Mohammad Ali Khan, Yin Yang, Deming Chen, Marianne Winslett, Hassan Sajjad, Preslav Nakov. Compressing large-scale transformer-based models: A case study on BERT. <span class="pub-links"><a href="https://direct.mit.edu/tacl/article/doi/10.1162/tacl_a_00413/107387/Compressing-Large-Scale-Transformer-Based-Models-A" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-ganesh2021compressing">BibTeX</button></span><div class="bib-panel" id="bib-ganesh2021compressing" hidden><pre>@article{ganesh2021compressing,
+  author  = {Ganesh, Prakhar and Chen, Yao and Lou, Xin and Khan, Mohammad Ali and
+             Yang, Yin and Chen, Deming and Winslett, Marianne and Sajjad, Hassan
+             and Nakov, Preslav},
+  title   = {Compressing large-scale transformer-based models: A case study on
+             {BERT}},
+  journal = {Transactions of the Association for Computational Linguistics},
+  year    = {2021},
+  volume  = {9},
+  pages   = {1061--1080},
+  doi     = {10.1162/tacl_a_00413}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[TSG'20]</b> Prakhar Ganesh, Xin Lou, <u><b>Yao Chen</b></u>, Rui Tan, David K.Y. Yau, Deming Chen, Marianne Winslett. Learning-based simultaneous detection and characterization of time delay attack in cyber-physical systems. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/9352977/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-ganesh2021learning">BibTeX</button></span><div class="bib-panel" id="bib-ganesh2021learning" hidden><pre>@article{ganesh2021learning,
+  author  = {Ganesh, Prakhar and Lou, Xin and Chen, Yao and Tan, Rui and Yau, David
+             K.Y. and Chen, Deming and Winslett, Marianne},
+  title   = {Learning-based simultaneous detection and characterization of time
+             delay attack in cyber-physical systems},
+  journal = {IEEE Transactions on Smart Grid},
+  year    = {2021},
+  volume  = {12},
+  number  = {4},
+  pages   = {3581--3593},
+  doi     = {10.1109/TSG.2021.3058682}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[TC'20]</b> Cheng Gong, <u><b>Yao Chen</b></u>, Ye Lu, Tao Li, Cong Hao, Deming Chen. Vecq: Minimal loss DNN model compression with vectorized weight quantization. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/9095420/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-gong2020vecq">BibTeX</button></span><div class="bib-panel" id="bib-gong2020vecq" hidden><pre>@article{gong2020vecq,
+  author  = {Gong, Cheng and Chen, Yao and Lu, Ye and Li, Tao and Hao, Cong and
+             Chen, Deming},
+  title   = {Vecq: Minimal loss {DNN} model compression with vectorized weight
+             quantization},
+  journal = {IEEE Transactions on Computers},
+  year    = {2020},
+  volume  = {70},
+  number  = {5},
+  pages   = {696--710},
+  doi     = {10.1109/TC.2020.2995593}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[TNanoBio'19]</b> Libo Huang, Bingo Wing-Kuen Ling, Ruichu Cai, Yan Zeng, Jiong He, <u><b>Yao Chen</b></u>. WMsorting: Wavelet packets decomposition and mutual information based spike sorting method. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/8681441/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-huang2019wmsorting">BibTeX</button></span><div class="bib-panel" id="bib-huang2019wmsorting" hidden><pre>@article{huang2019wmsorting,
+  author  = {Huang, Libo and Ling, Bingo Wing-Kuen and Cai, Ruichu and Zeng, Yan
+             and He, Jiong and Chen, Yao},
+  title   = {WMsorting: Wavelet packets decomposition and mutual information based
+             spike sorting method},
+  journal = {IEEE Transactions on NanoBioscience},
+  year    = {2019},
+  volume  = {18},
+  number  = {3},
+  pages   = {283--295},
+  doi     = {10.1109/TNB.2019.2909010}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[FGCS'18]</b> Jihe Wang, Danghui Wang, Meikang Qiu, <u><b>Yao Chen</b></u>, Bing Guo. A locality-aware shuffle optimization on fat-tree data centers. <span class="pub-links"><a href="https://linkinghub.elsevier.com/retrieve/pii/S0167739X17327310" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-wang2018locality">BibTeX</button></span><div class="bib-panel" id="bib-wang2018locality" hidden><pre>@article{wang2018locality,
+  author  = {Wang, Jihe and Wang, Danghui and Qiu, Meikang and Chen, Yao and Guo,
+             Bing},
+  title   = {A locality-aware shuffle optimization on fat-tree data centers},
+  journal = {Future Generation Computer Systems},
+  year    = {2018},
+  volume  = {89},
+  pages   = {31--43},
+  doi     = {10.1016/j.future.2018.06.016}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[TCAD'16]</b> Ying Chen, Tan Nguyen, <u><b>Yao Chen</b></u>, Swathi T. Gurumani, Yun Liang, Kyle Rupnow, Jason Cong, Wen-mei Hwu, Deming Chen. FCUDA-HB: Hierarchical and scalable bus architecture generation on FPGAs with the FCUDA flow. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/7450674/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-chen2016fcuda">BibTeX</button></span><div class="bib-panel" id="bib-chen2016fcuda" hidden><pre>@article{chen2016fcuda,
+  author  = {Chen, Ying and Nguyen, Tan and Chen, Yao and Gurumani, Swathi T. and
+             Liang, Yun and Rupnow, Kyle and Cong, Jason and Hwu, Wen-mei and Chen,
+             Deming},
+  title   = {{FCUDA}-{HB}: Hierarchical and scalable bus architecture generation on
+             {FPGAs} with the {FCUDA} flow},
+  journal = {IEEE Transactions on Computer-Aided Design of Integrated Circuits and
+             Systems},
+  year    = {2016},
+  volume  = {35},
+  number  = {12},
+  pages   = {2032--2045},
+  doi     = {10.1109/TCAD.2016.2552821}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[TVLSI'16]</b> <u><b>Yao Chen</b></u>, Swathi Gurumani, Yun Liang, Guofeng Li, Donghui Guo, Kyle Rupnow, Deming Chen. FCUDA-NoC: A scalable and efficient network-on-chip implementation for the CUDA-to-FPGA flow. <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/7349212/" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-chen2016fcudaa">BibTeX</button></span><div class="bib-panel" id="bib-chen2016fcudaa" hidden><pre>@article{chen2016fcudaa,
+  author  = {Chen, Yao and Gurumani, Swathi and Liang, Yun and Li, Guofeng and Guo,
+             Donghui and Rupnow, Kyle and Chen, Deming},
+  title   = {{FCUDA}-{NoC}: A scalable and efficient network-on-chip implementation
+             for the {CUDA}-to-{FPGA} flow},
+  journal = {IEEE Transactions on Very Large Scale Integration (VLSI) Systems},
+  year    = {2016},
+  volume  = {24},
+  number  = {6},
+  pages   = {2220--2233},
+  doi     = {10.1109/TVLSI.2015.2497259}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
   </ol>
 
   <h2>
@@ -135,8 +774,25 @@
     </font>
   </h2>
   <ul>
-    <li><b>[ArXiv]</b> Zining Zhang, <u><b>Yao Chen</b></u>, Bingsheng He, Zhenjie Zhang. Aggressive Post-Training Compression on Extremely Large Language Models. 2024.</li>
-    <li><b>[ArXiv]</b> <u><b>Yao Chen</b></u>, Junhao Pan, Xinheng Liu, Jinjun Xiong, Deming Chen. HiKonv: Maximizing the Throughput of Quantized Convolution With Novel Bit-wise Management and Computation. 2023.</li>
+    <li><b>[ArXiv]</b> Zining Zhang, <u><b>Yao Chen</b></u>, Bingsheng He, Zhenjie Zhang. Aggressive Post-Training Compression on Extremely Large Language Models. 2024. <span class="pub-links"><a href="https://arxiv.org/abs/2409.20094" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-zhang2024aggressive">BibTeX</button></span><div class="bib-panel" id="bib-zhang2024aggressive" hidden><pre>@misc{zhang2024aggressive,
+  author        = {Zhang, Zining and Chen, Yao and He, Bingsheng and Zhang, Zhenjie},
+  title         = {Aggressive Post-Training Compression on Extremely Large Language
+                   Models},
+  year          = {2024},
+  eprint        = {2409.20094},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li><b>[ArXiv]</b> <u><b>Yao Chen</b></u>, Junhao Pan, Xinheng Liu, Jinjun Xiong, Deming Chen. HiKonv: Maximizing the Throughput of Quantized Convolution With Novel Bit-wise Management and Computation. 2023. <span class="pub-links"><a href="https://arxiv.org/abs/2208.00763" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-chen2023hikonv">BibTeX</button></span><div class="bib-panel" id="bib-chen2023hikonv" hidden><pre>@misc{chen2023hikonv,
+  author        = {Chen, Yao and Pan, Junhao and Liu, Xinheng and Xiong, Jinjun and
+                   Chen, Deming},
+  title         = {{HiKonv}: Maximizing the Throughput of Quantized Convolution
+                   With Novel Bit-wise Management and Computation},
+  year          = {2023},
+  eprint        = {2208.00763},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
   </ul>
 
   <h2>
@@ -146,8 +802,28 @@
     </font>
   </h2>
   <ol>
-    <li>Xiaofan Zhang, <u><b>Yao Chen</b></u>, Cong Hao, Sitao Huang, Yuhong Li and Deming Chen. "Compilation and Optimizations for Efficient Machine Learning on Embedded Systems," In Embedded Machine Learning for Cyber-Physical, IoT, and Edge Computing, Springer Nature, 2023.</li>
-    <li>Daisuke Mashima, <u><b>Yao Chen</b></u>, Muhammad M. Roomi, Subhash Lakshminarayana, Deming Chen. "Cybersecurity for Modern Smart Grid Against Emerging Threats," In Foundations and Trends in Privacy and Security, 2023.</li>
+    <li>Xiaofan Zhang, <u><b>Yao Chen</b></u>, Cong Hao, Sitao Huang, Yuhong Li and Deming Chen. "Compilation and Optimizations for Efficient Machine Learning on Embedded Systems," In Embedded Machine Learning for Cyber-Physical, IoT, and Edge Computing, Springer Nature, 2023. <span class="pub-links"><a href="https://link.springer.com/10.1007/978-3-031-39932-9_3" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-zhang2023compilation">BibTeX</button></span><div class="bib-panel" id="bib-zhang2023compilation" hidden><pre>@incollection{zhang2023compilation,
+  author    = {Zhang, Xiaofan and Chen, Yao and Hao, Cong and Huang, Sitao and Li,
+               Yuhong and Chen, Deming},
+  title     = {Compilation and Optimizations for Efficient Machine Learning on
+               Embedded Systems},
+  booktitle = {Embedded Machine Learning for Cyber-Physical, IoT, and Edge
+               Computing},
+  year      = {2023},
+  pages     = {37--74},
+  publisher = {Springer Nature},
+  doi       = {10.1007/978-3-031-39932-9_3}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
+    <li>Daisuke Mashima, <u><b>Yao Chen</b></u>, Muhammad M. Roomi, Subhash Lakshminarayana, Deming Chen. "Cybersecurity for Modern Smart Grid Against Emerging Threats," In Foundations and Trends in Privacy and Security, 2023. <span class="pub-links"><a href="https://www.emerald.com/ftsec/article/5/4/70/1333214/Cybersecurity-for-Modern-Smart-Grid-Against" target="_blank" rel="noopener">Paper</a><button class="bib-btn" type="button" aria-expanded="false" aria-controls="bib-mashima2023cybersecurity">BibTeX</button></span><div class="bib-panel" id="bib-mashima2023cybersecurity" hidden><pre>@incollection{mashima2023cybersecurity,
+  author    = {Mashima, Daisuke and Chen, Yao and Roomi, Muhammad M. and
+               Lakshminarayana, Subhash and Chen, Deming},
+  title     = {Cybersecurity for Modern Smart Grid Against Emerging Threats},
+  booktitle = {Foundations and Trends in Privacy and Security},
+  year      = {2023},
+  pages     = {70--246},
+  publisher = {Now Publishers},
+  doi       = {10.1561/3300000035}
+}</pre><button class="bib-copy" type="button">Copy</button></div></li>
   </ol>
 
 </body>

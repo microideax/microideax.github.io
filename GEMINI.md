@@ -11,9 +11,10 @@ The `bak` directory contains a backup of a different website, for a conference c
 ## Key Files
 
 *   `index.html`: The main entry point of the website. It contains the basic structure of the page, including the header, navigation tabs, and content sections for "Home", "Funding", "Teaching", "Services", "Publicity", "Awards", and "Misc".
-*   `publication.html`: This file is loaded into an `iframe` in the "Publication" tab of `index.html`. It contains a list of academic publications.
+*   `publication.html`: The publications page. Each `<li>` ends with a `<span class="pub-links">` (Paper / PDF / BibTeX buttons) followed by a hidden `<div class="bib-panel" id="bib-<key>">` holding the BibTeX source in a `<pre>`. To add a paper, copy an existing `<li>` and update the citation key, links and BibTeX; keys follow `familyYYYYfirsttitleword` and must be unique.
+*   `bibtex.js`: Toggles the `.bib-panel` for a `.bib-btn` and copies the BibTeX for a `.bib-copy` button (Clipboard API, with a `execCommand` fallback).
 *   `publicity.html`: This file contains a list of invited talks and presentations. The content is duplicated in the `index.html` file under the "Publicity" tab.
-*   `style.css`: This file contains all the CSS styles for the website, controlling the layout, fonts, colors, and other visual aspects.
+*   `style.css`: This file contains all the CSS styles for the website, controlling the layout, fonts, colors, and other visual aspects. The publication link buttons and BibTeX panel are styled at the end of the file.
 *   `Yao-Homepage_files/`: This directory contains assets for the website, such as images.
 
 ## Usage
